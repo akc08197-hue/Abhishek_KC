@@ -1,92 +1,153 @@
+
 <!DOCTYPE html>
-<!-- This Website template was created by Abhishek K C -->
+<!-- 100SMILES Dental Care - aboutus.html -->
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <title>About Us | 100SMILES Dental Care</title>
   <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Francois+One&family=Roboto+Slab:wght@100..900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Francois+One&family=Roboto+Slab:wght@300;400;600&display=swap" rel="stylesheet">
+
   <link rel="stylesheet" href="css/styles.css">
 </head>
 
 <body>
   <div id="container">
+
+    <!-- Header -->
     <header>
-      <a href="index.html">
-        <img src="images/removing_teeth.jpeg" alt="100SMILES Dental Care logo">
-      </a>
-    </header>
+  <a href="index.html" class="logo-link">
+    <img src="images/logo.png" alt="100SMILES Dental Care logo">
+  </a>
 
-    <nav>
-      <ul>
-        <li><a href="index.html">Home&nbsp;</a></li>
-        <li><a href="aboutus.html">About&nbsp;Us&nbsp;</a></li>
-        <li><a href="contactus.html">Contact&nbsp;Us</a></li>
-      </ul>
-    </nav>
+  <div class="site-title">
+    <h1>100SMILES Dental Care</h1>
+    <p>Your partner in lifelong dental health</p>
+  </div>
 
+  <button id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation">☰</button>
+
+  <nav id="main-nav">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="aboutus.html">About&nbsp;Us</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="articles.html">Articles</a></li>
+      <li><a href="booking.html">Online&nbsp;Booking</a></li>
+      <li><a href="contactus.html">Contact&nbsp;Us</a></li>
+    </ul>
+  </nav>
+</header>
+
+
+    <!-- Main -->
     <main>
-      <h2>About 100SMILES Dental Care</h2>
-      <p>
-        100SMILES Dental Care has proudly served the Razole community for over three decades. 
-        Our mission is to provide quality dental care for all ages — from a child’s first visit 
-        to an adult’s regular check-up. With over 50 years of combined experience, we believe in 
-        preventive care, patient education, and compassionate treatment.
-      </p>
 
-      <h3>Our Commitment</h3>
-      <p>
-        We provide a full spectrum of dental services — from check-ups, cleanings, and fillings 
-        to orthodontics, implants, and cosmetic dentistry. Every treatment plan is personalized 
-        to suit the needs of our patients. We take pride in creating a friendly and comfortable 
-        environment where everyone feels welcome and cared for.
-      </p>
+      <!-- TECHNOLOGY SECTION -->
+      <section class="card">
+        <h2>Our Advanced Technology</h2>
 
-      <h3>Meet Our Team</h3>
+        <p>
+          At 100SMILES Dental Care, our commitment to modern dentistry ensures precise diagnosis, comfortable treatments, and better outcomes. Below is an overview of the advanced technology used at our clinic:
+        </p>
 
-      <div class="staff-grid">
-        <div class="staff-card">
-          <img src="images/Dr_JohannaGrey.png" alt="Dr Johanna Grey" class="round">
-          <h3>Dr. Johanna Grey</h3>
-          <p>Lead Dentist — Orthodontics Specialist</p>
+        <ul class="bullet-list">
+
+          <li>
+            <strong>Digital Imaging:</strong>
+            Used for a variety of treatments, including gum disease therapy, cavity detection, and teeth whitening. Produces clearer images while reducing radiation exposure.
+          </li>
+
+          <li>
+            <strong>Laser Dentistry:</strong>
+            Enables minimally invasive procedures, helping with gum reshaping, whitening, and treating infections with greater comfort and faster healing.
+          </li>
+
+          <li>
+            <strong>CAD/CAM Technology:</strong>
+            Computer-Aided Design & Manufacturing allows creation of custom dental restorations such as crowns, bridges, and veneers in a single visit — ensuring perfect fit and natural appearance.
+          </li>
+
+          <li>
+            <strong>3D Printing:</strong>
+            Used to create accurate dental models, surgical guides, and custom appliances. This improves planning and enhances treatment results.
+          </li>
+
+          <li>
+            <strong>Teledentistry:</strong>
+            Provides convenient access to dental care from home. Through virtual consultations, our dentists assess concerns, provide advice, and develop treatment plans without an in-person visit.
+          </li>
+
+        </ul>
+      </section>
+
+      <!-- Staff Grid -->
+      <section class="card">
+        <h2>Our Staff</h2>
+
+        <div class="staff-grid">
+
+          <article class="staff-card">
+            <img src="staff/Dr. Johanna Grey .png" alt="Dr. Johanna Grey" class="staff-photo">
+            <h3>Dr. Johanna Grey (DDS, Orthodontics)</h3>
+            <p>
+              Johanna embarked on her dental career after graduating from a distinguished institution.
+              Her focus on orthodontic excellence has shaped her journey and strengthened our team.
+            </p>
+          </article>
+
+          <article class="staff-card">
+            <img src="Staff/Dr. Emily Carter.jpeg" alt="Dr. Emily Carter" class="staff-photo">
+            <h3>Dr. Emily Carter (Pediatric Dentist)</h3>
+            <p>
+              Emily is a dedicated Pediatric Dentist with a passion for children's oral health, ensuring they
+              receive gentle and comforting care.
+            </p>
+          </article>
+
+          <article class="staff-card">
+            <img src="Staff/Dr Benedict Sloan.png" alt="Dr. Benedict Sloan" class="staff-photo">
+            <h3>Dr. Benedict Sloan (DMD)</h3>
+            <p>
+              Ben is a seasoned dentist whose years of experience and dedication to dental science make
+              him a cornerstone of 100SMILES Dental Care.
+            </p>
+          </article>
+
+          <article class="staff-card">
+            <img src="Staff/Richard Attam.jpeg" alt="Richard Attam" class="staff-photo">
+            <h3>Richard Attam (BDS)</h3>
+            <p>
+              Richard is our skilled Dental Hygienist whose expertise and compassion support our dentists
+              and ensure quality oral care for patients.
+            </p>
+          </article>
+
+          <article class="staff-card">
+            <img src="Staff/April Kepner.jpg" alt="April Kepner" class="staff-photo">
+            <h3>April Kepner - Receptionist</h3>
+            <p>
+              April is our warm and friendly receptionist who assists patients with enquiries and provides a
+              welcoming experience at our clinic.
+            </p>
+          </article>
+
         </div>
+      </section>
 
-        <div class="staff-card">
-          <img src="images/Dr_BenedictSloan.png" alt="Dr Benedict Sloan" class="round">
-          <h3>Dr. Benedict Sloan</h3>
-          <p>Dentist — Restorative and Preventive Dentistry</p>
-        </div>
-
-        <div class="staff-card">
-          <img src="images/Richard_Attam.jpeg" alt="Richard Attam" class="round">
-          <h3>Richard Attam</h3>
-          <p>Dental Hygienist — Preventive Care & Education</p>
-        </div>
-
-        <div class="staff-card">
-          <img src="images/April_Kepner.jpg" alt="April Kepner" class="round">
-          <h3>April Kepner</h3>
-          <p>Receptionist — Patient Relations & Appointments</p>
-        </div>
-      </div>
-
-      <h3>Why Choose Us?</h3>
-      <ul>
-        <li>Friendly and professional staff</li>
-        <li>Comprehensive range of dental services</li>
-        <li>Modern technology and safe procedures</li>
-        <li>Comfortable environment for all ages</li>
-      </ul>
     </main>
 
     <footer>
-      <p>
-        &copy; Copyright 2025. All Rights Reserved.
-        <a href="mailto:admin@100smilesdentalcare.com.au">admin@100smilesdentalcare.com.au</a>
-      </p>
+      <p>&copy; 2025 100SMILES Dental Care. All rights reserved.</p>
+      <p>Email: <a href="mailto:admin@100smilesdentalcare.com.au">admin@100smilesdentalcare.com.au</a></p>
     </footer>
+
   </div>
+
+  <script src="js/script.js"></script>
 </body>
 </html>

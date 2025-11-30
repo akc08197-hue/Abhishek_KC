@@ -1,0 +1,118 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Online Booking | 100SMILES Dental Care</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Francois+One&family=Roboto+Slab:wght@300;400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body>
+  <div id="container">
+
+    <header>
+  <a href="index.html" class="logo-link">
+    <img src="images/logo.png" alt="100SMILES Dental Care logo">
+  </a>
+
+  <div class="site-title">
+    <h1>100SMILES Dental Care</h1>
+    <p>Your partner in lifelong dental health</p>
+  </div>
+
+  <button id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation">☰</button>
+
+  <nav id="main-nav">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="aboutus.html">About&nbsp;Us</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="articles.html">Articles</a></li>
+      <li><a href="booking.html">Online&nbsp;Booking</a></li>
+      <li><a href="contactus.html">Contact&nbsp;Us</a></li>
+    </ul>
+  </nav>
+</header>
+
+
+    <main class="card">
+      <h2>Book an Appointment</h2>
+
+      <p>
+        Please complete the form below to request an appointment at 100SMILES Dental Care.
+        Required fields are marked with <span class="required">*</span>.
+      </p>
+
+      <form id="booking-form" novalidate>
+        <div class="form-group">
+          <label for="fullName">Full Name <span class="required">*</span></label>
+          <input type="text" id="fullName" name="fullName">
+          <span class="error-message" id="fullName-error"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email <span class="required">*</span></label>
+          <input type="email" id="email" name="email">
+          <span class="error-message" id="email-error"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="phone">Phone <span class="required">*</span></label>
+          <input type="tel" id="phone" name="phone">
+          <span class="error-message" id="phone-error"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="appointmentDate">Preferred Date <span class="required">*</span></label>
+          <input type="date" id="appointmentDate" name="appointmentDate">
+          <span class="error-message" id="date-error"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="reason">Reason for Visit <span class="required">*</span></label>
+          <select id="reason" name="reason">
+            <option value="">Please select</option>
+            <option value="checkup">Regular check-up</option>
+            <option value="cleaning">Cleaning</option>
+            <option value="pain">Tooth pain / emergency</option>
+            <option value="cosmetic">Cosmetic treatment</option>
+            <option value="other">Other</option>
+          </select>
+          <span class="error-message" id="reason-error"></span>
+        </div>
+
+        <div class="form-group checkbox-group">
+          <label>
+            <input type="checkbox" id="agree" name="agree">
+            I confirm that the information provided is accurate and I agree to be contacted about this appointment. <span class="required">*</span>
+          </label>
+          <span class="error-message" id="agree-error"></span>
+        </div>
+
+        <button type="submit" class="btn primary">Submit Booking</button>
+
+        <!-- not used for success text now, but can stay -->
+        <p id="form-success" class="success-message" aria-live="polite"></p>
+      </form>
+
+      <p class="form-note">
+        * 25% discount applies when you book through this online booking form, as per current announcements.
+      </p>
+    </main>
+
+    <footer>
+      <p>&copy; 2025 100SMILES Dental Care. All rights reserved.</p>
+      <p>Email: <a href="mailto:admin@100smilesdentalcare.com.au">admin@100smilesdentalcare.com.au</a></p>
+    </footer>
+  </div>
+
+  <!-- JS files -->
+  <script src="js/script.js"></script>
+  <script src="js/success.js"></script>
+</body>
+</html>

@@ -1,10 +1,13 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Contact Us - 100SMILES Dental Care</title>
+  <title>Contact Us | 100SMILES Dental Care</title>
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link href="https://fonts.googleapis.com/css2?family=Francois+One&family=Roboto+Slab:wght@100..900&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Francois+One&family=Roboto+Slab:wght@300;400;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
 </head>
 
@@ -12,45 +15,67 @@
   <div id="container">
 
     <header>
-      <a href="index.html"><img src="images/forward-fitness-logo.png" alt="100SMILES logo (placeholder)"></a>
-    </header>
+  <a href="index.html" class="logo-link">
+    <img src="images/logo.png" alt="100SMILES Dental Care logo">
+  </a>
 
-    <nav>
-      <ul>
-        <li><a href="index.html">Home&nbsp;</a></li>
-        <li><a href="aboutus.html">About&nbsp;Us&nbsp;</a></li>
-        <li><a href="template.html">Project&nbsp;Plan&nbsp;</a></li>
-        <li><a href="contactus.html">Contact&nbsp;Us</a></li>
-      </ul>
-    </nav>
+  <div class="site-title">
+    <h1>100SMILES Dental Care</h1>
+    <p>Your partner in lifelong dental health</p>
+  </div>
 
-    <main>
-      <h1>Contact 100SMILES Dental Care</h1>
+  <button id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation">☰</button>
 
-      <p>We look forward to hearing from you! Please reach out for bookings, questions, or emergencies.</p>
+  <nav id="main-nav">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="aboutus.html">About&nbsp;Us</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="articles.html">Articles</a></li>
+      <li><a href="booking.html">Online&nbsp;Booking</a></li>
+      <li><a href="contactus.html">Contact&nbsp;Us</a></li>
+    </ul>
+  </nav>
+</header>
 
-      <section id="contact-details">
+    <main class="contact-layout">
+      <section class="card">
+        <h2>Contact Details</h2>
+
         <p><strong>Phone:</strong> <a href="tel:+61750005599">07 5000 5599</a></p>
+        <p><strong>Fax:</strong> 07 4567 9999</p>
+        <p><strong>Address:</strong> 33 Fantail Street, Razole, Queensland.</p>
         <p><strong>Email:</strong> <a href="mailto:admin@100smilesdentalcare.com.au">admin@100smilesdentalcare.com.au</a></p>
-        <p><strong>Address:</strong> 33 Fantail Street, Razole, Queensland</p>
 
-        <h2>Opening Hours</h2>
-        <ul class="hours">
-          <li>Monday – Friday: 8:30am – 6:30pm</li>
-          <li>Saturday – Sunday: 8:30am – 1:00pm</li>
+
+        <h3>Trading hours:</h3>
+        <ul class="bullet-list">
+          <li>Monday – Friday: 8:30am - 6:30 PM</li>
+          <li>Saturday – Sunday: 8:30am-1pm</li>
         </ul>
 
-        <p><strong>Book your appointment:</strong> <a href="mailto:admin@100smilesdentalcare.com.au">Email us now to get 20% off your first visit!</a></p>
+        <p>
+          For general questions, bookings or follow-up, you can also use our
+          <a href="booking.html">online booking form</a>.
+        </p>
       </section>
 
-      <img src="images/clinic_front.jpeg" alt="100SMILES clinic front" class="round">
-
+      <aside class="card">
+        <h2>Find Us</h2>waiting?
+        <p>
+          Our friendly team at 100SMILES Dental Care is ready to welcome you and support your dental health.
+        </p>
+        <img src="images/waiting.jpeg" alt="Waiting room at 100SMILES Dental Care" class="responsive-img">
+      </aside>
     </main>
 
     <footer>
-      <p>&copy; 2025 100SMILES Dental Care | Designed by Abhishek K C</p>
+      <p>&copy; 2025 100SMILES Dental Care. All rights reserved.</p>
+      <p>Email: <a href="mailto:admin@100smilesdentalcare.com.au">admin@100smilesdentalcare.com.au</a></p>
     </footer>
 
   </div>
+
+  <script src="js/script.js"></script>
 </body>
 </html>
